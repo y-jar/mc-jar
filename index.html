@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="mc-jar: Minecraft skins, resource packs, shaders, and modpacks, browse and download."
+        />
+        <meta name="theme-color" content="#1a1a1a" />
+        <meta property="og:title" content="mc-jar | Minecraft resources" />
+        <meta
+            property="og:description"
+            content="Skins, resource packs, shaders, and modpacks by Park Jones."
+        />
+        <meta property="og:type" content="website" />
+        <title>mc-jar | Minecraft resources</title>
+        <link rel="icon" href="assets/img/favicon.png" />
+        <link
+            rel="preload"
+            href="assets/fonts/Monocraft-Regular.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link rel="stylesheet" href="assets/css/site.css" />
+        <script src="assets/js/main.js" defer></script>
+        <script src="assets/js/script.js" defer></script>
+    </head>
+    <body>
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <a class="brand" href="#top" aria-label="mc-jar, back to top">
+                <span class="brand-prompt">~/</span>mc-jar
+            </a>
+            <button
+                class="nav-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="site-nav"
+            >
+                menu
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Primary">
+                <a href="#skins">skins</a>
+                <a href="#resourcepacks">resource packs</a>
+                <a href="#shaders">shaders</a>
+                <a href="#modpacks">modpacks</a>
+            </nav>
+        </header>
+
+        <main id="main">
+            <section class="hero" id="top" aria-labelledby="hero-title">
+                <div class="terminal hero-terminal">
+                    <div class="terminal-bar" aria-hidden="true">
+                        <span class="terminal-jar" aria-hidden="true"></span>
+                        <span class="terminal-title">jar@mc:~</span>
+                    </div>
+                    <div class="terminal-body hero-body">
+                        <div class="hero-copy">
+                            <p class="prompt" aria-hidden="true">
+                                <span class="prompt-user">jar@mc</span
+                                ><span class="prompt-path">:~$</span> ls
+                            </p>
+                            <h1 id="hero-title">mc-jar</h1>
+                            <p class="role">Minecraft resources</p>
+                            <p class="hero-lede">
+                                Skins I make and give, resource packs, and
+                                shaders. Browse the jars below and grab
+                                anything you like.
+                            </p>
+                            <div class="hero-actions">
+                                <a class="button button-primary" href="#skins"
+                                    >browse skins</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="section"
+                id="skins"
+                aria-labelledby="skins-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">01</span>
+                    <h2 id="skins-title">skins</h2>
+                </div>
+                <p class="section-note">
+                    Drag the carousel to browse. Previews are assembled live
+                    from each 64x64 skin texture.
+                </p>
+                <div class="carousel" id="skin-carousel" aria-label="Skins carousel">
+                    <div class="carousel__track" id="skin-track">
+                        <!-- skin cards injected by script.js -->
+                    </div>
+                </div>
+            </section>
+
+            <section
+                class="section"
+                id="resourcepacks"
+                aria-labelledby="resourcepacks-title"
+            >
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">02</span>
+                    <h2 id="resourcepacks-title">resource packs</h2>
+                </div>
+                <div class="project-grid" id="resourcepacks-grid">
+                    <!-- pack cards injected by script.js -->
+                </div>
+            </section>
+
+            <section class="section" id="shaders" aria-labelledby="shaders-title">
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">03</span>
+                    <h2 id="shaders-title">shaders</h2>
+                </div>
+                <div class="project-grid" id="shaders-grid">
+                    <!-- shader cards injected by script.js -->
+                </div>
+            </section>
+
+            <section class="section" id="modpacks" aria-labelledby="modpacks-title">
+                <div class="section-head">
+                    <span class="section-kicker" aria-hidden="true">04</span>
+                    <h2 id="modpacks-title">modpacks</h2>
+                </div>
+                <div class="project-grid" id="modpacks-grid">
+                    <!-- modpack cards injected by script.js -->
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Park Jones <span aria-hidden="true">/</span> mc-jar.</p>
+            <p class="footer-meta">
+                Index generated by <code>scripts/gen-index.py</code>.
+            </p>
+        </footer>
+    </body>
+</html>
